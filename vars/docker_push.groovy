@@ -3,3 +3,4 @@ def call(String Project, String ImageTag, String dockerHubUser){
   sh "docker push ${dockerHubUser} -p $(dockerHubPass}"
 }
 sh "docker push ${dockerHubUser}/${Project}:${ImageTag}"
+}
